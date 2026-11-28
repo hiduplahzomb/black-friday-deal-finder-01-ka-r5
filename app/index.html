@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PriceProof — 298 Black Friday deals checked · 18 stores · 71 cross-store matchups · 35 fake-sale traps</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1 15 8 8 15 1 8Z' fill='%23ffb020'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1 15 8 8 15 1 8Z" fill="#ffb020"/></svg>PriceProof</span>
+    <span class="tagline">298 deals checked · 18 stores</span>
+  </div>
+  <div class="stats" id="stats">
+    <span><b id="stat-deals">298</b> verified deals</span>
+    <span><b>18</b> stores</span>
+    <span><b id="stat-low">62</b> new lows</span>
+    <span class="warn"><b id="stat-bad">35</b> fake sales flagged</span>
+  </div>
+</header>
+<div class="trust">Checked <b>28 Nov 2026, 13:30 UTC</b> · Prices read at the named store or a tracker that names it · No sponsored placement</div>
+
+<section class="controls" id="controls">
+  <div class="row row1">
+    <input id="q" type="search" placeholder="Search deals…" aria-label="Search deals">
+    <select id="cat"><option value="">All categories</option></select>
+    <select id="store"><option value="">All stores</option></select>
+    <select id="disc"><option value="">Any discount</option><option value="20">20%+ off list</option><option value="30">30%+ off list</option><option value="40">40%+ off list</option><option value="50">50%+ off list</option></select>
+    <select id="budget"><option value="">Any budget</option><option value="50">Under $50</option><option value="150">Under $150</option><option value="500">Under $500</option></select>
+    <select id="sort"><option value="featured">Sort: featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="disc">Biggest % off</option><option value="save">Biggest $ saved</option></select>
+    <button id="viewBtn" class="btn">Table</button>
+    <button id="filterBtn" class="btn filter-toggle" aria-expanded="false">Filters <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6z" fill="currentColor"/></svg></button>
+  </div>
+  <div class="row row2" id="pills"></div>
+</section>
+
+<main>
+  <div class="resultline"><span id="count"></span><span id="activeFilters"></span></div>
+  <div id="grid" class="grid"></div>
+  <div id="tableWrap" class="tablewrap" hidden>
+    <table id="ledger">
+      <thead><tr><th>Deal</th><th>Best vs highest</th><th>Sale · List · off</th><th>90d avg / ATL</th><th>vs 90d</th><th>Verdict</th><th>Shop</th><th></th></tr></thead>
+      <tbody id="ledgerBody"></tbody>
+    </table>
+  </div>
+  <p id="empty" class="empty" hidden>No deals match. Clear the search or a filter.</p>
+</main>
+
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="sheet" id="sheet"></div>
+</div>
+<div id="stickyBar" class="stickybar" hidden>Shortlist: <b><span id="stickyCount">0</span> deals · Save <span id="stickySave">$0</span></b></div>
+
+<footer>
+  <p><b>How we check.</b> Prices read 28 Nov 2026 (13:30 UTC) at the named store or a tracker that names it. “90-day avg” is the average street price over the 90 days before 28 Nov 2026. A <b>fake sale</b> claims a big cut off list while selling at or above the 90-day average — skip it. Always confirm the price at checkout. PriceProof is independent, not affiliated with any store.</p>
+  <p class="fine">298 deals · 18 stores · All prices in USD · Checked 28 November 2026 · PriceProof</p>
+</footer>
+</body>
+</html>
